@@ -1,3 +1,9 @@
+"""Phone battery at 3% delivers its verdict in one line.
+
+Deterministic, standard library only. Writes entry.txt into
+/output, or into the directory given as the first argument.
+"""
+
 import os
 import sys
 
