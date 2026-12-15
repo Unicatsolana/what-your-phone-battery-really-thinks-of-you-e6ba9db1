@@ -14,6 +14,7 @@ def main():
     assert 1 <= len(ENTRY_TEXT) <= 200
     assert "\n" not in ENTRY_TEXT
     assert len(ENTRY_TEXT.split()) <= 25
+    assert ENTRY_TEXT.strip(), "entry must not be only whitespace"
     out_dir = sys.argv[1] if len(sys.argv) > 1 else "/output"
     os.makedirs(out_dir, exist_ok=True)
     with open(os.path.join(out_dir, "entry.txt"), "w", encoding="utf-8") as f:
